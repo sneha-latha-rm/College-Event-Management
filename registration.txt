@@ -1,0 +1,4 @@
+Student Name: Ananya
+Register Number: 101
+Event Name: Tech Fest
+Registration Date: 30 November 2026
